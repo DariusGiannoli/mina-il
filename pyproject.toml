@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mina_il"
+version = "0.1.0"
+description = "Imitation learning library for Mina — dataset, ACT/Diffusion Policy, training and evaluation"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mina_il*"]
+zip-safe = false
